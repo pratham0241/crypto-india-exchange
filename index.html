@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crypto India Exchange - Coming Soon</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: #151a22;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    .container {
+      background: #1d232d;
+      border-radius: 24px;
+      box-shadow: 0 6px 48px rgba(0,0,0,0.4);
+      display: flex;
+      flex-direction: row;
+      padding: 48px 32px;
+      min-width: 720px;
+      max-width: 900px;
+      gap: 32px;
+    }
+    .left {
+      flex: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .logo-box {
+      width: 68px;
+      height: 68px;
+      background: linear-gradient(135deg, #ff903d 0%, #ff2e7d 100%);
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 24px #bf3a7e44;
+    }
+    .logo-icon {
+      font-size: 2.2rem;
+      color: #fff7;
+      font-weight: bold;
+      user-select: none;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 0.01em;
+    }
+    .subtitle {
+      color: #b7bac7;
+      margin: 5px 0 24px 0;
+      font-size: 1rem;
+    }
+    .coming-soon {
+      font-weight: bold;
+      margin-bottom: 8px;
+      font-size: 1.14rem;
+    }
+    .desc {
+      color: #b7bac7;
+      margin-bottom: 24px;
+      font-size: 1rem;
+    }
+    .countdown {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .countdown-box {
+      background: #232b39;
+      border-radius: 10px;
+      padding: 12px 18px;
+      text-align: center;
+      min-width: 58px;
+    }
+    .countdown-value {
+      font-size: 1.35rem;
+      font-weight: bold;
+    }
+    .countdown-label {
+      color: #b7bac7;
+      font-size: 0.9rem;
+    }
+    .notify-wrap {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .notify-wrap input {
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+      background: #232b39;
+      color: #fff;
+      outline: none;
+      width: 210px;
+    }
+    .notify-btn {
+      background: linear-gradient(135deg, #ff903d 0%, #ff2e7d 100%);
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: bold;
+      padding: 10px 24px;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+    .notify-btn:hover {
+      opacity: 0.85;
+    }
+    .footer {
+      color: #6c7284;
+      font-size: 0.97rem;
+      margin-top: 16px;
+    }
+    .right {
+      flex: 1.5;
+      background: #181d23;
+      border-radius: 16px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 18px;
+      min-width: 220px;
+    }
+    .about-title {
+      font-weight: bold;
+      font-size: 1.1rem;
+      margin-bottom: 2px;
+    }
+    .about-text {
+      color: #b7bac7;
+      font-size: 0.97rem;
+      margin-bottom: 10px;
+    }
+    .follow {
+      margin-bottom: 5px;
+      font-weight: bold;
+      font-size: 1.02rem;
+    }
+    .socials {
+      display: flex;
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+    .social {
+      background: #232b39;
+      color: #fff;
+      border-radius: 7px;
+      min-width: 32px;
+      text-align: center;
+      padding: 7px 0;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      opacity: 0.7;
+    }
+    .status {
+      color: #b7bac7;
+      font-size: 0.97rem;
+      margin-bottom: 0;
+    }
+    @media (max-width: 900px) {
+      .container { flex-direction: column; min-width: unset; max-width: 98vw; }
+      .right { min-width: unset; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <div class="logo-box">
+        <span class="logo-icon">₿</span>
+      </div>
+      <h1>Crypto India Exchange</h1>
+      <div class="subtitle">Secure — Fast — India-focused crypto trading</div>
+      <div class="coming-soon">We're launching soon</div>
+      <div class="desc">
+        Building a safe and simple exchange tailored for Indian users.<br>
+        Sign up to get notified when we go live.
+      </div>
+      <div class="countdown" id="countdown">
+        <div class="countdown-box">
+          <div class="countdown-value" id="days">29</div>
+          <div class="countdown-label">Days</div>
+        </div>
+        <div class="countdown-box">
+          <div class="countdown-value" id="hours">16</div>
+          <div class="countdown-label">Hours</div>
+        </div>
+        <div class="countdown-box">
+          <div class="countdown-value" id="minutes">01</div>
+          <div class="countdown-label">Minutes</div>
+        </div>
+        <div class="countdown-box">
+          <div class="countdown-value" id="seconds">54</div>
+          <div class="countdown-label">Seconds</div>
+        </div>
+      </div>
+      <div class="notify-wrap">
+        <input type="email" placeholder="Your email address" />
+        <button class="notify-btn">Notify Me</button>
+      </div>
+      <div class="footer">© 2025 Crypto India Exchange</div>
+    </div>
+    <div class="right">
+      <div class="about-title">About</div>
+      <div class="about-text">
+        Crypto India Exchange will offer INR deposits, low fees, and a secure wallet.<br>
+        We're focused on compliance and a smooth onboarding experience for Indian traders.
+      </div>
+      <div class="follow">Follow us</div>
+      <div class="socials">
+        <div class="social">T</div>
+        <div class="social">Te</div>
+        <div class="social">in</div>
+      </div>
+      <div class="status"><b>Status:</b> Private beta — invite only</div>
+    </div>
+  </div>
+  <script>
+    // Set your launch date here
+    const launchDate = new Date("2025-09-09T04:30:00Z").getTime();
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = launchDate - now;
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById("days").textContent = days < 10 ? '0' + days : days;
+      document.getElementById("hours").textContent = hours < 10 ? '0' + hours : hours;
+      document.getElementById("minutes").textContent = minutes < 10 ? '0' + minutes : minutes;
+      document.getElementById("seconds").textContent = seconds < 10 ? '0' + seconds : seconds;
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+  </script>
+</body>
+</html>
